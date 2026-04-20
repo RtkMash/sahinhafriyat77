@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Şahin Hafriyat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>ŞAHİN HAFRİYAT</h1>
+
+    <div class="logo">
+        <a href="index.html">
+            <img src="img/logo.png" alt="Şahin Hafriyat">
+        </a>
+    </div>
+
+    <nav>
+        <a href="#hero">Ana Sayfa</a>
+        <a href="#services">Hizmetler</a>
+        <a href="#projects">Projeler</a>
+        <a href="#contact">İletişim</a>
+    </nav>
+</header>
+
+<section id="hero" class="hero">
+    <h1>ŞAHİN HAFRİYAT</h1>
+    <p>Profesyonel Hafriyat Hizmeti İşinde Usta Ve Deneyimli Ekip.</p>
+</section>
+
+<section class="about">
+    <div class="about-img left">
+        <img src="img/düz.png" alt="Sol Fotoğraf">
+    </div>
+
+    <div class="about-text">
+        <h2>Hakkımızda</h2>
+        <h3>30 Yıllık Tecrübe</h3>
+        <p>
+            Şahin Hafriyat 30 yıldır sektöründe aranan hafriyat firmalarından biri olarak, markalaşıp yükselen değerlerden birisidir. Alt yapı çalışmalarında tecrübesinden istifade edilen firmamız, sahip olduğu Makine Parkuru ile en zorlu projelerde yanınızda yer almaktadır. Şahin Hafriyat, profesyonel operatörler eşliğinde temel açma, bina yıkımı ve hafriyatı, asbest söküm, yol yapımı, dolgu sıkıştırma-tesviye, moloz atımı ve nakliye işleri, mini fore kazık-sondaj kazıları ve tüm alt yapı çalışmaları ile hizmet vermektedir.
+        </p>
+    </div>
+
+    <div class="about-img right">
+        <img src="img/düz.png" alt="Sağ Fotoğraf">
+    </div>
+</section>
+
+<footer class="site-footer">
+
+    <div class="footer-top">
+        <h3>ŞAHİN HAFRİYAT</h3>
+        <p>Profesyonel Hafriyat Yıkım Altyapı Gibi Güzel Güven Arıyorsanız Şahin Hafriyat Yıkım Altyapı Hafriyat Bilgi İçin Bizle İletişime Geçin.</p>
+    </div>
+
+    <div class="footer-links">
+        <div>
+            <h4>Bilgiler</h4>
+            <a href="bilgi.html">Hakkımızda</a>
+        </div>
+
+        <div>
+            <h4>İletişim</h4>
+            <p>sahinharf@gmail.com</p>
+            <p>+90 555 555 55 55</p>
+            <p>Türkiye</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Şahin Hafriyat - Tüm hakları saklıdır</p>
+    </div>
+
+
+    <button id="topBtn">↑</button>
+
+<script>
+let btn = document.getElementById("topBtn");
+
+window.onscroll = function() {
+    if (document.documentElement.scrollTop > 300) {
+        btn.style.display = "block";
+    } else {
+        btn.style.display = "none";
+    }
+};
+
+btn.onclick = function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+};
+</script>
+</footer>
